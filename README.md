@@ -1,6 +1,6 @@
 # my-first-repo
 
-A simple Python hello world project.
+This is my first github repo.
 
 ## Usage
 
